@@ -1,0 +1,13 @@
+name: yogamber rana
+
+on:
+  push:
+     branches: [ main ]
+  
+jobs:
+  demo:
+     runs-on: ubuntu-latest
+
+     steps:
+       - name: Greeting
+         run: echo "hello form appun"
